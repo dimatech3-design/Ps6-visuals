@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "ps5visuals",
+  "version": "${version}",
+  "name": "PS5 Pulse Visuals",
+  "description": "PS5-style HUD with pulse effects.",
+  "environment": "client",
+  "entrypoints": { "client": ["ps5.visuals.PS5VisualsClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
